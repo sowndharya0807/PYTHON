@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Request a Demo - Idhuku Fleet AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <main>
+      <section class="card">
+        <h1>Request a demo</h1>
+        <p class="small-text">
+          Share your name and we will reach out with a personalized AI GPS tracking walkthrough.
+        </p>
+        <form method="post" action="{{ url_for('hello') }}">
+          <label>
+            <span class="small-text">Your name</span>
+            <input type="text" name="name" placeholder="Enter your name" required />
+          </label>
+          <button type="submit">Send request</button>
+          <a class="button-link" href="{{ url_for('home') }}">Back to overview</a>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
