@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Idhuku Fleet AI - Real-Time GPS Tracking</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div>
+          <span class="badge">AI + IoT Mobility</span>
+          <h1>AI enhances real-time GPS tracking for vehicles with the Idhuku app build.</h1>
+          <p>
+            A smart fleet companion that fuses IoT sensors, predictive AI models, and a live command
+            center to keep every vehicle visible, safe, and efficient — minute by minute.
+          </p>
+          <div class="stat-grid">
+            <div class="stat">
+              <h3>99.8%</h3>
+              <p class="small-text">Location accuracy with multi-sensor fusion.</p>
+            </div>
+            <div class="stat">
+              <h3>24/7</h3>
+              <p class="small-text">Always-on anomaly alerts and route guidance.</p>
+            </div>
+            <div class="stat">
+              <h3>30%</h3>
+              <p class="small-text">Average fuel savings with AI route optimization.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Live Fleet Snapshot</h2>
+          <p class="small-text">
+            Track every vehicle, monitor driver behavior, and respond instantly with AI-driven
+            recommendations and automated incident logging.
+          </p>
+          <div class="section">
+            <h3>Active alerts</h3>
+            <ul class="small-text">
+              <li>Geo-fence exit detected — Route 42.</li>
+              <li>Engine temperature spike — Vehicle 18.</li>
+              <li>ETA risk — AI suggests alternate corridor.</li>
+            </ul>
+          </div>
+          <a class="button-link" href="{{ url_for('hello') }}">Request a demo</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Why Idhuku AI Tracking?</h2>
+        <div class="features">
+          <div class="feature">
+            <h3>Predictive GPS Intelligence</h3>
+            <p class="small-text">AI forecasts delays and re-routes vehicles before congestion hits.</p>
+          </div>
+          <div class="feature">
+            <h3>IoT Sensor Fusion</h3>
+            <p class="small-text">Combine GPS, OBD-II, temperature, and motion sensors into one view.</p>
+          </div>
+          <div class="feature">
+            <h3>Driver Safety Scorecards</h3>
+            <p class="small-text">Identify harsh braking, idle time, and compliance risks automatically.</p>
+          </div>
+          <div class="feature">
+            <h3>Instant Alerting</h3>
+            <p class="small-text">Push notifications for geo-fence breaches, route drift, and theft risk.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Idhuku App Workflow</h2>
+        <div class="workflow">
+          <div class="workflow-step">
+            <h3>1. Connect</h3>
+            <p class="small-text">Install IoT sensors and pair each vehicle in minutes.</p>
+          </div>
+          <div class="workflow-step">
+            <h3>2. Monitor</h3>
+            <p class="small-text">Live maps, diagnostics, and performance KPIs update in real time.</p>
+          </div>
+          <div class="workflow-step">
+            <h3>3. Optimize</h3>
+            <p class="small-text">AI suggests better routes, stops, and maintenance windows.</p>
+          </div>
+          <div class="workflow-step">
+            <h3>4. Report</h3>
+            <p class="small-text">Export compliance, safety, and fuel efficiency dashboards.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div>
+          <h2>Build your smart fleet now</h2>
+          <p class="small-text">
+            Tell us about your vehicles and get a tailored IoT + AI tracking setup within days.
+          </p>
+        </div>
+        <a class="button-link" href="{{ url_for('hello') }}">Start the Idhuku build</a>
+      </section>
+
+      <footer>
+        Crafted for real-time fleet visibility, predictive safety, and AI-driven efficiency.
+      </footer>
+    </main>
+  </body>
+</html>
